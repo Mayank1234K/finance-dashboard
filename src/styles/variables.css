@@ -1,0 +1,40 @@
+:root {
+  --card-radius: 22px;
+  --inner-radius: 16px;
+  --shadow: 0 20px 50px rgba(0, 0, 0, 0.16);
+  --transition: all 0.28s ease;
+}
+
+:root[data-theme="dark"] {
+  --bg: #0b1020;
+  --bg-gradient: linear-gradient(180deg, #09101d 0%, #0c1324 100%);
+  --surface: #131a2e;
+  --surface-2: #1b2440;
+  --border: #27314f;
+  --text: #e5ecff;
+  --muted: #97a3c2;
+  --primary: #4f8cff;
+  --primary-soft: rgba(79, 140, 255, 0.12);
+  --success: #22c55e;
+  --success-soft: rgba(34, 197, 94, 0.12);
+  --danger: #ef4444;
+  --danger-soft: rgba(239, 68, 68, 0.12);
+  --warning: #f59e0b;
+}
+
+:root[data-theme="light"] {
+  --bg: #f3f6fb;
+  --bg-gradient: linear-gradient(180deg, #f8fbff 0%, #eef4fb 100%);
+  --surface: #ffffff;
+  --surface-2: #eef4fb;
+  --border: #d8e0ee;
+  --text: #172033;
+  --muted: #5f6f8f;
+  --primary: #2563eb;
+  --primary-soft: rgba(37, 99, 235, 0.1);
+  --success: #16a34a;
+  --success-soft: rgba(22, 163, 74, 0.12);
+  --danger: #dc2626;
+  --danger-soft: rgba(220, 38, 38, 0.12);
+  --warning: #d97706;
+}

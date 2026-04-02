@@ -1,0 +1,42 @@
+export const mockTransactions = [
+  { id: "TXN-1001", date: "2026-03-02", description: "March Salary", amount: 65000, category: "Salary", type: "income" },
+  { id: "TXN-1002", date: "2026-03-03", description: "Apartment Rent", amount: 15000, category: "Rent", type: "expense" },
+  { id: "TXN-1003", date: "2026-03-04", description: "Groceries - DMart", amount: 2850, category: "Groceries", type: "expense" },
+  { id: "TXN-1004", date: "2026-03-05", description: "Freelance UI Project", amount: 12000, category: "Freelance", type: "income" },
+  { id: "TXN-1005", date: "2026-03-06", description: "Electricity Bill", amount: 1800, category: "Utilities", type: "expense" },
+  { id: "TXN-1006", date: "2026-03-08", description: "Dining - BBQ Nation", amount: 2200, category: "Dining", type: "expense" },
+  { id: "TXN-1007", date: "2026-03-10", description: "Mutual Fund SIP", amount: 5000, category: "Investments", type: "expense" },
+  { id: "TXN-1008", date: "2026-03-11", description: "Cab and Metro", amount: 950, category: "Transport", type: "expense" },
+  { id: "TXN-1009", date: "2026-03-13", description: "Internet Recharge", amount: 899, category: "Utilities", type: "expense" },
+  { id: "TXN-1010", date: "2026-03-14", description: "Movie Night", amount: 760, category: "Entertainment", type: "expense" },
+  { id: "TXN-1011", date: "2026-02-02", description: "February Salary", amount: 65000, category: "Salary", type: "income" },
+  { id: "TXN-1012", date: "2026-02-05", description: "Rent Payment", amount: 15000, category: "Rent", type: "expense" },
+  { id: "TXN-1013", date: "2026-02-07", description: "Supermarket", amount: 3100, category: "Groceries", type: "expense" },
+  { id: "TXN-1014", date: "2026-02-09", description: "Team Lunch", amount: 1750, category: "Dining", type: "expense" },
+  { id: "TXN-1015", date: "2026-02-12", description: "Freelance API Work", amount: 9000, category: "Freelance", type: "income" },
+  { id: "TXN-1016", date: "2026-02-16", description: "Fuel", amount: 1600, category: "Transport", type: "expense" },
+  { id: "TXN-1017", date: "2026-02-18", description: "Water Bill", amount: 650, category: "Utilities", type: "expense" },
+  { id: "TXN-1018", date: "2026-02-20", description: "Online Course", amount: 2499, category: "Education", type: "expense" },
+  { id: "TXN-1019", date: "2026-01-02", description: "January Salary", amount: 63000, category: "Salary", type: "income" },
+  { id: "TXN-1020", date: "2026-01-05", description: "Rent", amount: 15000, category: "Rent", type: "expense" },
+  { id: "TXN-1021", date: "2026-01-06", description: "Groceries", amount: 2750, category: "Groceries", type: "expense" },
+  { id: "TXN-1022", date: "2026-01-09", description: "Mobile Recharge", amount: 599, category: "Utilities", type: "expense" },
+  { id: "TXN-1023", date: "2026-01-12", description: "Bus Pass", amount: 1200, category: "Transport", type: "expense" },
+  { id: "TXN-1024", date: "2026-01-14", description: "Side Project Payment", amount: 7000, category: "Freelance", type: "income" },
+  { id: "TXN-1025", date: "2026-01-17", description: "Coffee and Snacks", amount: 480, category: "Dining", type: "expense" },
+  { id: "TXN-1026", date: "2026-01-22", description: "Streaming Subscription", amount: 699, category: "Entertainment", type: "expense" }
+];
+
+export const categoryOptions = [
+  "All",
+  "Salary",
+  "Freelance",
+  "Rent",
+  "Groceries",
+  "Utilities",
+  "Dining",
+  "Transport",
+  "Entertainment",
+  "Investments",
+  "Education"
+];
