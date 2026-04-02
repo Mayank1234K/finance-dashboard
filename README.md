@@ -1,4 +1,4 @@
-# Northstar Pulse - Finance Dashboard UI
+# Zorvyn Pulse - Finance Dashboard UI
 
 A clean and interactive frontend-only finance dashboard built for a UI evaluation assignment.  
 The project focuses on component design, dashboard structure, basic data handling, and user interaction using mock financial data.
@@ -7,7 +7,7 @@ The project focuses on component design, dashboard structure, basic data handlin
 Add your deployed Vercel or Netlify link here.
 
 ## Repository
-Add your GitHub repository link here.
+(https://github.com/Mayank1234K/finance-dashboard)
 
 ## Features
 
