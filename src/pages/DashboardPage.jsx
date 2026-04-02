@@ -21,7 +21,7 @@ export default function DashboardPage() {
       <aside className="sidebar">
         <div>
           <div className="brand">
-            <div className="brand-logo">NP</div>
+            <div className="brand-logo">ZN</div>
             <div>
               <h1>Zorvyn</h1>
               <p>Personal finance dashboard</p>
